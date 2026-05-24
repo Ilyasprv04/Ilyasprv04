@@ -32,4 +32,13 @@ Focused on building real-world applications that actually solve problems.
 ---
 
 ### GitHub Stats
-![](https://streak-stats.demolab.com/?user=ilyasprv04&theme=tokyonight&hide_border=false)
+<table border="0" cellspacing="0">
+  <tr>
+    <td valign="top">
+      <img src="https://streak-stats.demolab.com/?user=ilyasprv04&theme=tokyonight&hide_border=true" />
+    </td>
+    <td valign="top">
+      <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=ilyasprv04&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&layout=compact" />
+    </td>
+  </tr>
+</table>
